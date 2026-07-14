@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avtobrat · Avtoblog · SM Pro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">AO</div>
+      <div>
+        <h1>AVTOBRAT · AVTOBLOG · SM PRO</h1>
+        <p>Professional moy va filtr katalogi</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button id="langBtn" class="ghost">UZ / RU</button>
+      <button id="cartBtn" class="cart">Savatcha <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <span class="badge">Oil House · Tashkent</span>
+      <h2>Mashina uchun to‘g‘ri moy va filtrni tez toping</h2>
+      <p>Dvigatel, ATF, CVT, DCT, reduktor, elektromobil va barcha turdagi filtrlar.</p>
+    </div>
+    <div class="hero-card">
+      <strong>Telefon:</strong>
+      <a href="tel:+998901258589">+998 90 125 85 89</a>
+      <span>Instagram: @avtoblog_oil</span>
+    </div>
+  </section>
+
+  <main>
+    <section class="finder">
+      <h3>Avtomobil bo‘yicha tanlash</h3>
+      <div class="finder-grid">
+        <select id="brandSelect">
+          <option value="">Markani tanlang</option>
+        </select>
+        <select id="modelSelect" disabled>
+          <option value="">Modelni tanlang</option>
+        </select>
+        <select id="systemSelect">
+          <option value="">Tizimni tanlang</option>
+          <option value="engine">Dvigatel</option>
+          <option value="atf">ATF / AKPP</option>
+          <option value="cvt">CVT</option>
+          <option value="dct">DCT</option>
+          <option value="ev">EV reduktor</option>
+          <option value="filter">Filtrlar</option>
+        </select>
+        <button id="findBtn" class="primary">Topish</button>
+      </div>
+    </section>
+
+    <section class="catalog-head">
+      <div>
+        <h3>Mahsulotlar katalogi</h3>
+        <p id="resultText">Barcha mahsulotlar</p>
+      </div>
+      <input id="searchInput" type="search" placeholder="Nomi yoki artikuli bo‘yicha qidirish..." />
+    </section>
+
+    <section class="categories" id="categories"></section>
+    <section class="products" id="products"></section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h3>Savatcha</h3>
+      <button id="closeCart">×</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-total">
+      <span>Jami:</span>
+      <strong id="cartTotal">0 so‘m</strong>
+    </div>
+    <a id="telegramOrder" class="primary order-btn" href="#" target="_blank">Telegram orqali buyurtma</a>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <footer>
+    <strong>Avtobrat · Avtoblog · SM Pro</strong>
+    <span>© 2026 · Tashkent, Uzbekistan</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
